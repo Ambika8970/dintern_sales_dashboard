@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Category,Product_Name,Quantity,Unit_Price,Region
+ORD-1281,2026-03-10,Sports,Adjustable Dumbbell Set,1,166.19,North
+ORD-1153,2025-09-08,Electronics,Mechanical Keyboard,2,125.86,East
+ORD-1297,2026-04-05,Sports,Insulated Hydration Pack,2,57.00,West
+ORD-1241,2025-12-14,Electronics,USB-C Docking Station,1,89.59,North
+ORD-1353,2026-06-13,Electronics,USB-C Docking Station,2,90.04,West
+ORD-1047,2025-04-03,Sports,Carbon Trekking Poles,3,74.36,North
+ORD-1339,2026-05-25,Clothing,Running Sneakers,2,96.83,East
+ORD-1480,2026-12-14,Home & Kitchen,Stainless Steel Pour-Over Kettle,3,56.55,West
+ORD-1059,2025-04-15,Books,Practical Python Patterns,1,42.37,North
+ORD-1100,2025-06-11,Books,Designing Data-Intensive Systems,1,43.96,East
+ORD-1287,2026-03-17,Electronics,Smart Fitness Watch,1,206.02,East
+ORD-1171,2025-10-01,Sports,Carbon Trekking Poles,3,73.48,East
+ORD-1095,2025-06-01,Electronics,USB-C Docking Station,2,86.79,East
+ORD-1088,2025-05-24,Books,World Atlas of Coffee,1,32.50,West
+ORD-1440,2026-10-28,Clothing,Slim Fit Chino Pants,1,55.84,North
+ORD-1380,2026-07-22,Home & Kitchen,Bamboo Cutting Board Set,2,34.89,North
+ORD-1129,2025-08-11,Electronics,Wireless Noise-Canceling Headphones,1,184.53,East
+ORD-1307,2026-04-11,Sports,Carbon Trekking Poles,3,71.26,East
+ORD-1320,2026-04-26,Clothing,Merino Wool Crewneck Sweater,1,74.25,North
+ORD-1169,2025-09-29,Clothing,Linen Button-Down Shirt,4,50.24,West
+ORD-1270,2026-02-25,Books,Trail Runner's Almanac,1,25.12,East
+ORD-1227,2025-12-02,Books,Minimalist Home Cooking,4,30.30,South
+ORD-1473,2026-12-08,Electronics,27-inch QHD Monitor,2,303.31,East
+ORD-1443,2026-10-30,Electronics,Portable Bluetooth Speaker,4,65.00,West
+ORD-1389,2026-08-11,Electronics,Smart Fitness Watch,1,207.22,North
+ORD-1243,2025-12-18,Home & Kitchen,Programmable Espresso Maker,1,259.71,East
+ORD-1274,2026-03-01,Home & Kitchen,Bamboo Cutting Board Set,4,36.01,North
+ORD-1137,2025-08-26,Sports,Carbon Trekking Poles,3,77.01,West
+ORD-1413,2026-09-03,Electronics,USB-C Docking Station,1,89.86,West
+ORD-1195,2025-10-25,Sports,Eco-Grip Yoga Mat,2,43.23,South
+ORD-1076,2025-05-11,Sports,Indoor Cycling Pedal Set,1,87.42,East
+ORD-1377,2026-07-20,Home & Kitchen,Programmable Espresso Maker,1,254.05,North
+ORD-1272,2026-02-27,Clothing,Running Sneakers,2,97.50,East
+ORD-1336,2026-05-17,Home & Kitchen,Programmable Espresso Maker,2,251.41,East
+ORD-1476,2026-12-08,Clothing,Organic Cotton T-Shirt,1,25.56,West
+ORD-1134,2025-08-22,Clothing,Organic Cotton T-Shirt,4,24.20,East
+ORD-1420,2026-09-22,Sports,Carbon Trekking Poles,3,78.59,West
+ORD-1015,2025-02-14,Sports,Carbon Trekking Poles,3,71.36,West
+ORD-1109,2025-06-28,Home & Kitchen,HEPA Air Purifier,2,159.76,North
+ORD-1154,2025-09-08,Books,World Atlas of Coffee,4,31.84,North
+ORD-1232,2025-12-06,Sports,Insulated Hydration Pack,1,59.65,South
+ORD-9002,2026-01-22,Clothing,Running Sneakers,,94.00,South
+ORD-1346,2026-06-07,Electronics,27-inch QHD Monitor,2,295.57,West
+ORD-1452,2026-11-07,Home & Kitchen,Cast Iron Skillet (12-inch),2,47.17,South
+ORD-1118,2025-07-23,Sports,Insulated Hydration Pack,1,57.94,East
+ORD-1093,2025-05-28,Clothing,Linen Button-Down Shirt,3,50.66,West
+ORD-1074,2025-05-09,Books,Modern Analytics Playbook,1,39.77,East
+ORD-1288,2026-03-18,Clothing,Organic Cotton T-Shirt,4,25.90,North
+ORD-1010,2025-01-27,Home & Kitchen,Programmable Espresso Maker,2,237.27,North
+ORD-1244,2025-12-18,Books,Trail Runner's Almanac,2,23.95,North
+ORD-1453,2026-11-10,Electronics,Smart Fitness Watch,2,191.75,South
+ORD-1248,2025-12-20,Sports,Insulated Hydration Pack,1,58.28,West
+ORD-1458,2026-11-17,Home & Kitchen,Insulated Travel Mug,2,27.59,West
+ORD-1066,2025-04-25,Electronics,Smart Fitness Watch,1,199.91,West
+ORD-1419,2026-09-21,Sports,Insulated Hydration Pack,3,59.08,North
+ORD-1470,2026-12-05,Books,World Atlas of Coffee,2,32.06,North
+ORD-1121,2025-07-24,Electronics,Wireless Noise-Canceling Headphones,2,174.10,East
+ORD-1094,2025-05-30,Books,Modern Analytics Playbook,4,38.46,East
+ORD-1362,2026-07-04,Books,World Atlas of Coffee,3,31.24,South
+ORD-1222,2025-11-25,Electronics,USB-C Docking Station,3,89.69,South
+ORD-1148,2025-09-04,Sports,Carbon Trekking Poles,3,72.32,South
+ORD-1267,2026-02-20,Home & Kitchen,Stainless Steel Pour-Over Kettle,2,58.98,North
+ORD-1410,2026-09-02,Books,Practical Python Patterns,3,41.73,South
+ORD-1099,2025-06-11,Clothing,Running Sneakers,3,92.14,West
+ORD-1424,2026-09-25,Home & Kitchen,Insulated Travel Mug,4,27.42,North
+ORD-1196,2025-10-26,Home & Kitchen,HEPA Air Purifier,2,164.32,West
+ORD-1388,2026-08-07,Clothing,Running Sneakers,1,95.12,South
+ORD-1190,2025-10-22,Clothing,Linen Button-Down Shirt,4,47.63,West
+ORD-1247,2025-12-20,Clothing,Linen Button-Down Shirt,1,50.84,East
+ORD-1069,2025-04-28,Books,Modern Analytics Playbook,3,36.99,North
+ORD-1439,2026-10-26,Clothing,Waterproof Shell Jacket,1,127.45,West
+ORD-1481,2026-12-14,Electronics,Portable Bluetooth Speaker,4,64.84,West
+ORD-1364,2026-07-06,Electronics,Smart Fitness Watch,2,194.81,North
+ORD-1344,2026-06-04,Sports,All-Weather Soccer Ball,3,33.08,South
+ORD-1428,2026-10-03,Home & Kitchen,Insulated Travel Mug,2,26.88,North
+ORD-1386,2026-08-01,Clothing,Organic Cotton T-Shirt,6,25.98,South
+ORD-1237,2025-12-09,Clothing,Linen Button-Down Shirt,2,48.51,East
+ORD-1208,2025-11-11,Electronics,USB-C Docking Station,3,93.50,North
+ORD-1107,2025-06-15,Clothing,Linen Button-Down Shirt,2,48.74,West
+ORD-1286,2026-03-16,Sports,Insulated Hydration Pack,2,58.45,South
+ORD-1175,2025-10-03,Home & Kitchen,Bamboo Cutting Board Set,4,33.04,West
+ORD-1157,2025-09-11,Home & Kitchen,Cast Iron Skillet (12-inch),2,45.53,West
+ORD-1087,2025-05-24,Home & Kitchen,Cast Iron Skillet (12-inch),1,45.87,North
+ORD-1376,2026-07-20,Books,Trail Runner's Almanac,4,25.04,West
+ORD-1231,2025-12-05,Home & Kitchen,Bamboo Cutting Board Set,3,33.09,East
+ORD-1381,2026-07-22,Electronics,Portable Bluetooth Speaker,3,67.35,North
+ORD-1166,2025-09-28,Books,World Atlas of Coffee,4,32.62,West
+ORD-1303,2026-04-10,Home & Kitchen,HEPA Air Purifier,1,156.94,North
+ORD-1221,2025-11-22,Books,World Atlas of Coffee,4,32.13,East
+ORD-1298,2026-04-05,Home & Kitchen,Insulated Travel Mug,4,25.92,North
+ORD-1042,2025-03-24,Home & Kitchen,Programmable Espresso Maker,1,238.88,South
+ORD-1359,2026-06-28,Electronics,Mechanical Keyboard,2,118.08,South
+ORD-1263,2026-02-11,Clothing,Linen Button-Down Shirt,3,50.90,South
+ORD-1136,2025-08-24,Electronics,Smart Fitness Watch,2,194.44,West
+ORD-1063,2025-04-21,Clothing,Slim Fit Chino Pants,3,56.44,South
+ORD-1323,2026-05-02,Home & Kitchen,Stainless Steel Pour-Over Kettle,2,57.50,East
+ORD-1332,2026-05-13,Home & Kitchen,Bamboo Cutting Board Set,3,33.52,East
+ORD-1046,2025-04-02,Books,Designing Data-Intensive Systems,1,44.15,West
+ORD-1343,2026-06-02,Clothing,Waterproof Shell Jacket,1,125.54,North
+ORD-1049,2025-04-04,Books,World Atlas of Coffee,1,31.04,South
+ORD-1003,2025-01-07,Electronics,Mechanical Keyboard,2,117.32,North
+ORD-1173,2025-10-03,Home & Kitchen,Cast Iron Skillet (12-inch),2,47.08,South
+ORD-1225,2025-11-29,Books,Practical Python Patterns,5,40.25,North
+ORD-1108,2025-06-18,Clothing,Organic Cotton T-Shirt,3,25.61,South
+ORD-1211,2025-11-13,home & kitchen  ,Carbon Trekking Poles,1,72.60,North
+ORD-1457,2026-11-16,Electronics,Wireless Noise-Canceling Headphones,2,173.47,East
+ORD-1482,2026-12-16,Electronics,Mechanical Keyboard,1,124.26,South
+ORD-1161,2025-09-16,Books,Minimalist Home Cooking,4,28.73,West
+ORD-1387,2026-08-05,Books,Modern Analytics Playbook,2,38.93,East
+ORD-1026,2025-03-03,Electronics,Mechanical Keyboard,2,119.56,South
+ORD-1205,2025-11-08,Books,Minimalist Home Cooking,4,29.80,East
+ORD-1018,2025-02-16,Books,Minimalist Home Cooking,2,30.79,South
+ORD-1050,2025-04-04,Sports,Adjustable Dumbbell Set,2,162.18,East
+ORD-1394,2026-08-16,Electronics,Mechanical Keyboard,2,122.39,East
+ORD-1012,2025-02-02,Books,Modern Analytics Playbook,1,38.27,South
+ORD-1379,2026-07-22,Electronics,Mechanical Keyboard,3,125.27,East
+ORD-1486,2026-12-27,Electronics,27-inch QHD Monitor,1,298.22,West
+ORD-1324,2026-05-02,Clothing,Waterproof Shell Jacket,3,121.73,East
+ORD-1113,2025-07-10,Home & Kitchen,Bamboo Cutting Board Set,1,33.68,North
+ORD-1335,2026-05-16,Sports,All-Weather Soccer Ball,4,31.86,East
+ORD-1273,2026-02-28,Electronics,Portable Bluetooth Speaker,2,65.46,North
+ORD-1229,2025-12-03,Clothing,Merino Wool Crewneck Sweater,3,76.84,South
+ORD-1083,2025-05-20,Sports,Carbon Trekking Poles,2,73.79,West
+ORD-1423,2026-09-25,Electronics,Mechanical Keyboard,1,115.94,West
+ORD-9003,2025-07-08,Home & Kitchen,HEPA Air Purifier,1,,East
+ORD-1464,2026-11-27,Sports,Indoor Cycling Pedal Set,2,87.69,North
+ORD-1203,2025-11-05,Electronics,USB-C Docking Station,2,90.74,East
+ORD-1478,2026-12-12,Sports,Eco-Grip Yoga Mat,2,41.96,North
+ORD-1039,2025-03-21,Sports,Indoor Cycling Pedal Set,2,84.62,East
+ORD-1304,2026-04-10,Electronics,Smart Fitness Watch,2,208.39,East
+ORD-9008,2026-02-17,Home & Kitchen,,1,58.00,West
+ORD-1485,2026-12-25,Clothing,Organic Cotton T-Shirt,1,25.46,West
+ORD-1466,2026-12-02,Sports,Indoor Cycling Pedal Set,1,81.31,West
+ORD-1055,2025-04-11,Electronics,Portable Bluetooth Speaker,1,68.04,West
+ORD-1091,2025-05-27,Clothing,Waterproof Shell Jacket,3,125.26,North
+ORD-1401,2026-08-22,Clothing,Linen Button-Down Shirt,3,47.56,North
+ORD-1110,2025-06-30,Sports,Adjustable Dumbbell Set,2,173.87,North
+ORD-1098,2025-06-06,Electronics,Mechanical Keyboard,3,115.36,West
+ORD-1177,2025-10-06,Clothing,Running Sneakers,1,90.60,North
+ORD-1315,2026-04-21,Home & Kitchen,Programmable Espresso Maker,2,244.93,South
+ORD-1184,2025-10-16,Home & Kitchen,Programmable Espresso Maker,2,243.67,North
+ORD-1429,2026-10-04,Books,Trail Runner's Almanac,1,23.10,West
+ORD-1313,2026-04-19,Home & Kitchen,Programmable Espresso Maker,1,247.75,West
+ORD-1182,2025-10-12,Electronics,Portable Bluetooth Speaker,4,65.87,South
+ORD-1240,2025-12-14,Sports,Insulated Hydration Pack,2,60.87,South
+ORD-1463,2026-11-26,Sports,Insulated Hydration Pack,2,61.10,East
+ORD-1167,2025-09-28,Home & Kitchen,Bamboo Cutting Board Set,3,35.10,East
+ORD-1085,2025-05-22,Home & Kitchen,Stainless Steel Pour-Over Kettle,1,60.09,North
+ORD-1442,2026-10-30,Sports,Insulated Hydration Pack,1,57.28,West
+ORD-1351,2026-06-12,Home & Kitchen,HEPA Air Purifier,2,151.42,West
+ORD-1114,2025-07-14,Home & Kitchen,Programmable Espresso Maker,1,252.19,West
+ORD-9006,2026-08-11,Clothing,Merino Wool Crewneck Sweater,2,0.00,East
+ORD-1017,2025-02-16,Books,Designing Data-Intensive Systems,2,46.64,South
+ORD-1368,2026-07-11,Home & Kitchen,Stainless Steel Pour-Over Kettle,3,56.21,South
+ORD-1469,2026-12-04,Electronics,USB-C Docking Station,3,93.52,North
+ORD-1194,2025-10-24,Sports,Adjustable Dumbbell Set,2,170.15,North
+ORD-1151,2025-09-07,Clothing,Waterproof Shell Jacket,2,120.65,East
+ORD-1341,2026-05-30,Sports,Adjustable Dumbbell Set,1,169.31,South
+ORD-1334,2026-05-16,Electronics,Portable Bluetooth Speaker,4,67.00,South
+ORD-1096,2025-06-02,Sports,Eco-Grip Yoga Mat,1,40.15,West
+ORD-1290,2026-03-21,Home & Kitchen,HEPA Air Purifier,1,165.28,West
+ORD-1051,2025-04-06,Electronics,Portable Bluetooth Speaker,1,65.39,East
+ORD-1299,2026-04-06,Sports,Carbon Trekking Poles,2,76.96,East
+ORD-1057,2025-04-12,Sports,All-Weather Soccer Ball,3,32.92,North
+ORD-1397,2026-08-21,Home & Kitchen,HEPA Air Purifier,2,154.30,East
+ORD-1279,2026-03-08,Home & Kitchen,Programmable Espresso Maker,1,248.41,East
+ORD-1032,2025-03-09,Clothing,Running Sneakers,3,92.93,North
+ORD-1300,2026-04-07,Electronics,27-inch QHD Monitor,1,289.13,North
+ORD-1306,2026-04-11,Clothing,Linen Button-Down Shirt,4,47.79,South
+ORD-1202,2025-11-04,Home & Kitchen,Programmable Espresso Maker,2,244.67,East
+ORD-1251,2025-12-29,Electronics,Smart Fitness Watch,1,197.73,South
+ORD-1186,2025-10-21,Electronics,Portable Bluetooth Speaker,3,64.76,South
+ORD-1141,2025-08-28,Clothing,Merino Wool Crewneck Sweater,1,74.11,South
+ORD-1408,2026-08-30,Sports,Eco-Grip Yoga Mat,2,42.67,East
+ORD-1425,2026-09-26,Clothing,Waterproof Shell Jacket,3,119.19,North
+ORD-1104,2025-06-13,Books,Practical Python Patterns,3,40.69,North
+ORD-1431,2026-10-11,Books,Designing Data-Intensive Systems,4,43.49,South
+ORD-1295,2026-04-02,Electronics,Portable Bluetooth Speaker,3,66.25,West
+ORD-1236,2025-12-08,Books,Practical Python Patterns,4,40.52,West
+ORD-1348,2026-06-10,Electronics,Mechanical Keyboard,1,125.35,North
+ORD-1174,2025-10-03,Clothing,Organic Cotton T-Shirt,2,23.90,South
+ORD-1277,2026-03-04,Clothing,Organic Cotton T-Shirt,1,26.16,North
+ORD-1132,2025-08-20,Sports,Eco-Grip Yoga Mat,1,41.14,West
+ORD-1102,2025-06-13,Books,Trail Runner's Almanac,1,23.72,East
+ORD-1207,2025-11-10,Clothing,Merino Wool Crewneck Sweater,2,76.56,East
+ORD-1064,2025-04-22,Clothing,Waterproof Shell Jacket,3,123.86,South
+ORD-1183,2025-10-13,Home & Kitchen,Stainless Steel Pour-Over Kettle,2,59.79,West
+ORD-1447,2026-11-03,Electronics,Smart Fitness Watch,2,198.28,East
+ORD-1479,2026-12-13,Electronics,27-inch QHD Monitor,1,302.43,West
+ORD-1228,2025-12-02,Sports,Insulated Hydration Pack,1,60.57,East
+ORD-1056,2025-04-12,Sports,Carbon Trekking Poles,3,78.00,East
+ORD-1011,2025-02-01,Electronics,Wireless Noise-Canceling Headphones,2,175.04,South
+ORD-1475,2026-12-08,Clothing,Organic Cotton T-Shirt,4,26.12,West
+ORD-1179,2025-10-09,Home & Kitchen,HEPA Air Purifier,1,155.99,South
+ORD-1181,2025-10-12,Books,Trail Runner's Almanac,3,24.80,South
+ORD-1282,2026-03-10,Books,Designing Data-Intensive Systems,4,47.20,South
+ORD-1176,2025-10-04,Home & Kitchen,Insulated Travel Mug,4,26.90,West
+ORD-1426,2026-10-02,Books,Modern Analytics Playbook,4,36.74,South
+ORD-1302,2026-04-09,Clothing,Slim Fit Chino Pants,1,56.70,North
+ORD-1209,2025-11-12,Books,Trail Runner's Almanac,3,24.76,East
+ORD-1448,2026-11-03,Books,Practical Python Patterns,5,40.85,North
+ORD-1259,2026-02-02,Electronics,Mechanical Keyboard,2,116.22,East
+ORD-1409,2026-08-30,Sports,Eco-Grip Yoga Mat,1,43.90,South
+ORD-1230,2025-12-03,Books,World Atlas of Coffee,1,32.97,South
+ORD-1352,2026-06-13,Sports,Carbon Trekking Poles,1,76.96,North
+ORD-1219,2025-11-20,Clothing,Merino Wool Crewneck Sweater,2,81.22,East
+ORD-1454,2026-11-11,Home & Kitchen,HEPA Air Purifier,1,164.06,East
+ORD-1390,2026-08-12,Clothing,Linen Button-Down Shirt,3,47.13,West
+ORD-1264,2026-02-15,Sports,All-Weather Soccer Ball,4,32.13,West
+ORD-1403,2026-08-24,Electronics,USB-C Docking Station,2,91.96,West
+ORD-1310,2026-04-16,Books,Trail Runner's Almanac,2,24.56,West
+ORD-1411,2026-09-02,Books,Designing Data-Intensive Systems,3,45.26,East
+ORD-1226,2025-11-30,Clothing,Organic Cotton T-Shirt,3,24.03,East
+ORD-1462,2026-11-24,Books,Trail Runner's Almanac,3,23.02,South
+ORD-1417,2026-09-15,Electronics,USB-C Docking Station,2,90.61,East
+ORD-1472,2026-12-07,Clothing,Linen Button-Down Shirt,4,47.85,North
+ORD-1465,2026-12-02,Home & Kitchen,Stainless Steel Pour-Over Kettle,3,59.64,South
+ORD-1289,2026-03-19,Books,Practical Python Patterns,3,40.00,North
+ORD-1459,2026-11-20,Clothing,Waterproof Shell Jacket,1,118.58,North
+ORD-1200,2025-11-03,Home & Kitchen,Insulated Travel Mug,5,27.08,East
+ORD-1249,2025-12-27,Electronics,Portable Bluetooth Speaker,2,62.75,South
+ORD-1052,2025-04-06,Clothing,Linen Button-Down Shirt,3,50.46,West
+ORD-1245,2025-12-19,Electronics,Portable Bluetooth Speaker,2,66.73,North
+ORD-1436,2026-10-23,Clothing,Organic Cotton T-Shirt,5,23.82,North
+ORD-1070,2025-04-28,Home & Kitchen,Stainless Steel Pour-Over Kettle,1,59.47,North
+ORD-1116,2025-07-19,Books,Trail Runner's Almanac,4,23.76,North
+ORD-1082,2025-05-19,Books,World Atlas of Coffee,4,32.09,West
+ORD-1367,2026-07-07,Electronics,27-inch QHD Monitor,1,279.71,East
+ORD-1285,2026-03-15,Books,Designing Data-Intensive Systems,5,45.65,North
+ORD-1418,2026-09-16,Books,World Atlas of Coffee,2,31.88,North
+ORD-9009,2025-05-30,Books,World Atlas of Coffee,2,32.50,
+ORD-1246,2025-12-20,Clothing,Slim Fit Chino Pants,5,54.92,East
+ORD-1398,2026-08-21,Electronics,Mechanical Keyboard,3,117.04,North
+ORD-1375,2026-07-19,Books,Modern Analytics Playbook,4,38.31,North
+ORD-1218,2025-11-19,Sports,Indoor Cycling Pedal Set,1,87.07,West
+ORD-1067,2025-04-26,Electronics,Smart Fitness Watch,2,201.29,West
+ORD-1075,2025-05-09,Home & Kitchen,Insulated Travel Mug,5,25.89,East
+ORD-1357,2026-06-26,Electronics,USB-C Docking Station,1,91.79,West
+ORD-1392,2026-08-12,Electronics,27-inch QHD Monitor,1,287.55,East
+ORD-1170,2025-10-01,Books,World Atlas of Coffee,1,32.85,North
+ORD-1112,2025-07-10,Electronics,Wireless Noise-Canceling Headphones,1,178.26,West
+ORD-1356,2026-06-23,Home & Kitchen,Insulated Travel Mug,5,25.70,West
+ORD-1483,2026-12-20,Home & Kitchen,Cast Iron Skillet (12-inch),2,47.41,West
+ORD-1467,2026-12-03,Home & Kitchen,Programmable Espresso Maker,2,252.28,West
+ORD-1020,2025-02-21,Clothing,Organic Cotton T-Shirt,3,24.58,West
+ORD-1283,2026-03-12,Sports,Indoor Cycling Pedal Set,2,82.76,South
+ORD-1278,2026-03-07,Sports,Adjustable Dumbbell Set,2,176.79,East
+ORD-1313,2026-04-19,Home & Kitchen,Programmable Espresso Maker,1,247.75,West
+ORD-1432,2026-10-17,Electronics,Smart Fitness Watch,2,193.92,North
+ORD-1130,2025-08-16,Home & Kitchen,Insulated Travel Mug,5,27.21,East
+ORD-1025,2025-03-02,Electronics,Wireless Noise-Canceling Headphones,2,175.76,West
+ORD-1149,2025-09-05,Books,Trail Runner's Almanac,2,24.46,East
+ORD-1022,2025-02-28,Clothing,Linen Button-Down Shirt,1,50.07,South
+ORD-1192,2025-10-22,Clothing,Linen Button-Down Shirt,1,51.52,North
+ORD-1250,2025-12-27,Electronics,Smart Fitness Watch,2,192.71,West
+ORD-1235,2025-12-07,Clothing,Merino Wool Crewneck Sweater,2,81.41,West
+ORD-1309,2026-04-14,Home & Kitchen,Bamboo Cutting Board Set,1,34.75,North
+ORD-1212,2025-11-13,Electronics,USB-C Docking Station,2,93.51,South
+ORD-1119,2025-07-23,Home & Kitchen,Bamboo Cutting Board Set,1,32.93,North
+ORD-1329,2026-05-12,Electronics,Mechanical Keyboard,3,120.06,South
+ORD-1048,2025-04-04,Home & Kitchen,Bamboo Cutting Board Set,3,33.88,North
+ORD-1144,2025-09-01,Home & Kitchen,Stainless Steel Pour-Over Kettle,1,56.64,North
+ORD-1073,2025-05-05,Sports,Eco-Grip Yoga Mat,2,43.22,North
+ORD-1427,2026-10-03,Home & Kitchen,Cast Iron Skillet (12-inch),2,45.18,North
+ORD-1252,2026-01-04,Books,Practical Python Patterns,1,40.35,North
+ORD-1318,2026-04-23,Clothing,Waterproof Shell Jacket,2,123.12,East
+ORD-1122,2025-07-26,Sports,Carbon Trekking Poles,3,76.46,North
+ORD-1474,2026-12-08,Electronics,USB-C Docking Station,3,89.36,East
+ORD-1054,2025-04-10,Clothing,Slim Fit Chino Pants,5,57.40,East
+ORD-1158,2025-09-11,Clothing,Merino Wool Crewneck Sweater,4,76.15,West
+ORD-1193,2025-10-23,Books,World Atlas of Coffee,4,31.91,South
+ORD-1001,2025-01-01,Home & Kitchen,Stainless Steel Pour-Over Kettle,2,60.20,West
+ORD-1355,2026-06-22,Home & Kitchen,Stainless Steel Pour-Over Kettle,1,56.82,South
+ORD-1444,2026-11-01,Sports,Adjustable Dumbbell Set,1,167.35,South
+ORD-1421,2026-09-23,Books,Modern Analytics Playbook,2,36.77,West
+ORD-1120,2025-07-24,Sports,Carbon Trekking Poles,2,75.11,West
+ORD-1013,2025-02-08,  electronics ,Stainless Steel Pour-Over Kettle,1,60.25,North
+ORD-1210,2025-11-12,Clothing,Running Sneakers,2,93.68,West
+ORD-1004,2025-01-07,Clothing,Running Sneakers,2,96.86,South
+ORD-1078,2025-05-14,Home & Kitchen,Insulated Travel Mug,5,27.16,East
+ORD-1455,2026-11-12,Sports,Indoor Cycling Pedal Set,2,85.37,North
+ORD-1446,2026-11-01,Clothing,Waterproof Shell Jacket,1,126.59,South
+ORD-1101,2025-06-11,Clothing,Organic Cotton T-Shirt,4,25.37,East
+ORD-1253,2026-01-06,Home & Kitchen,Bamboo Cutting Board Set,1,33.48,East
+ORD-1340,2026-05-30,Home & Kitchen,Cast Iron Skillet (12-inch),1,48.41,North
+ORD-1238,2025-12-10,Clothing,Linen Button-Down Shirt,4,51.43,North
+ORD-1125,2025-08-01,Home & Kitchen,HEPA Air Purifier,1,153.55,North
+ORD-1156,2025-09-11,Books,Trail Runner's Almanac,2,23.67,West
+ORD-1150,2025-09-07,Clothing,Running Sneakers,2,93.75,East
+ORD-1103,2025-06-13,Sports,Eco-Grip Yoga Mat,4,40.05,North
+ORD-1477,2026-12-12,Electronics,USB-C Docking Station,1,88.74,South
+ORD-1005,2025-01-10,Home & Kitchen,HEPA Air Purifier,1,152.22,West
+ORD-1345,2026-06-04,Books,World Atlas of Coffee,1,33.03,West
+ORD-1319,2026-04-25,Home & Kitchen,Insulated Travel Mug,1,27.48,North
+ORD-1384,2026-07-31,Sports,All-Weather Soccer Ball,2,30.44,East
+ORD-1400,2026-08-22,Home & Kitchen,Insulated Travel Mug,2,25.79,South
+ORD-1160,2025-09-14,Electronics,Mechanical Keyboard,2,120.64,North
+ORD-1145,2025-09-01,Sports,Indoor Cycling Pedal Set,2,86.12,West
+ORD-1239,2025-12-11,Electronics,Mechanical Keyboard,1,118.30,South
+ORD-1036,2025-03-16,Electronics,Portable Bluetooth Speaker,2,64.86,West
+ORD-1415,2026-09-06,Electronics,USB-C Docking Station,2,93.49,East
+ORD-1326,2026-05-05,Home & Kitchen,HEPA Air Purifier,1,158.36,East
+ORD-1371,2026-07-15,Home & Kitchen,Insulated Travel Mug,4,27.77,West
+ORD-1317,2026-04-22,Books,Minimalist Home Cooking,2,30.31,West
+ORD-1321,2026-04-26,Books,Minimalist Home Cooking,2,29.60,South
+ORD-1027,2025-03-03,Sports,Adjustable Dumbbell Set,2,161.09,South
+ORD-1258,2026-02-01,Clothing,Running Sneakers,1,96.72,East
+ORD-1373,2026-07-18,Electronics,Wireless Noise-Canceling Headphones,2,175.53,North
+ORD-1369,2026-07-11,Sports,Carbon Trekking Poles,3,77.41,North
+ORD-1293,2026-03-28,Home & Kitchen,Bamboo Cutting Board Set,1,35.31,East
+ORD-1347,2026-06-10,Home & Kitchen,Bamboo Cutting Board Set,2,36.04,North
+ORD-1139,2025-08-28,Home & Kitchen,HEPA Air Purifier,2,165.42,North
+ORD-1164,2025-09-25,Electronics,27-inch QHD Monitor,1,277.68,South
+ORD-1214,2025-11-16,Home & Kitchen,Bamboo Cutting Board Set,4,36.02,North
+ORD-1181,2025-10-12,Books,Trail Runner's Almanac,3,24.80,South
+ORD-1165,2025-09-26,Electronics,Mechanical Keyboard,3,122.46,East
+ORD-1115,2025-07-15,Electronics,Mechanical Keyboard,3,121.25,North
+ORD-1215,2025-11-17,Books,Minimalist Home Cooking,2,30.55,South
+ORD-1075,2025-05-09,Home & Kitchen,Insulated Travel Mug,5,25.89,East
+ORD-1019,2025-02-18,Clothing,Merino Wool Crewneck Sweater,3,77.51,South
+ORD-1092,2025-05-28,Clothing,Linen Button-Down Shirt,2,47.40,West
+ORD-1077,2025-05-13,Clothing,Linen Button-Down Shirt,2,49.50,West
+ORD-9010,invalid-date,Sports,All-Weather Soccer Ball,3,31.99,North
+ORD-1187,2025-10-21,Books,Modern Analytics Playbook,5,39.66,North
+ORD-1437,2026-10-24,Electronics,Mechanical Keyboard,1,120.94,East
+ORD-1024,2025-03-01,Home & Kitchen,Bamboo Cutting Board Set,2,34.12,North
+ORD-1385,2026-08-01,Electronics,Portable Bluetooth Speaker,2,65.46,North
+ORD-1372,2026-07-17,Electronics,Portable Bluetooth Speaker,4,68.01,West
+ORD-1023,2025-03-01,Home & Kitchen,Insulated Travel Mug,1,27.66,North
+ORD-1002,2025-01-06,Clothing,Slim Fit Chino Pants,1,52.97,North
+ORD-1471,2026-12-06,Electronics,Wireless Noise-Canceling Headphones,2,174.93,West
+ORD-1117,2025-07-23,Electronics,USB-C Docking Station,3,93.56,West
+ORD-1382,2026-07-25,Electronics,27-inch QHD Monitor,1,281.17,North
+ORD-1294,2026-03-28,Clothing,Organic Cotton T-Shirt,2,26.23,West
+ORD-1053,2025-04-06,Books,Trail Runner's Almanac,3,24.84,West
+ORD-1131,2025-08-20,Books,Practical Python Patterns,5,42.47,East
+ORD-1081,2025-05-18,Clothing,Merino Wool Crewneck Sweater,2,76.22,East
+ORD-1189,2025-10-21,Electronics,Smart Fitness Watch,2,205.09,West
+ORD-1361,2026-06-29,Home & Kitchen,Stainless Steel Pour-Over Kettle,1,58.17,North
+ORD-1291,2026-03-25,Sports,Insulated Hydration Pack,1,58.00,North
+ORD-1456,2026-11-12,Clothing,Linen Button-Down Shirt,1,49.81,East
+ORD-1378,2026-07-21,Clothing,Waterproof Shell Jacket,3,129.09,South
+ORD-1450,2026-11-05,Clothing,Waterproof Shell Jacket,3,126.16,North
+ORD-1404,2026-08-25,Clothing,Organic Cotton T-Shirt,6,24.37,West
+ORD-1234,2025-12-07,Electronics,27-inch QHD Monitor,2,298.06,North
+ORD-1366,2026-07-07,Sports,Carbon Trekking Poles,3,75.00,North
+ORD-1040,2025-03-22,Clothing,Waterproof Shell Jacket,3,121.93,North
+ORD-1422,2026-09-25,Home & Kitchen,Programmable Espresso Maker,2,238.74,West
+ORD-1296,2026-04-02,Clothing,Organic Cotton T-Shirt,6,25.21,South
+ORD-1445,2026-11-01,Home & Kitchen,Programmable Espresso Maker,2,259.75,North
+ORD-1033,2025-03-10,Electronics,Wireless Noise-Canceling Headphones,2,181.75,East
+ORD-1269,2026-02-23,Electronics,27-inch QHD Monitor,1,281.85,North
+ORD-1140,2025-08-28,Books,World Atlas of Coffee,3,32.75,East
+ORD-9007,2025-11-28,,Portable Bluetooth Speaker,2,64.99,South
+ORD-1172,2025-10-01,Sports,Carbon Trekking Poles,3,76.66,North
+ORD-1016,2025-02-15,Electronics,USB-C Docking Station,1,86.28,West
+ORD-1061,2025-04-21,Clothing,Merino Wool Crewneck Sweater,4,75.83,West
+ORD-1138,2025-08-26,Books,World Atlas of Coffee,2,31.48,East
+ORD-1065,2025-04-23,Books,Designing Data-Intensive Systems,2,42.81,West
+ORD-1191,2025-10-22,Sports,All-Weather Soccer Ball,1,31.78,North
+ORD-1086,2025-05-24,Clothing,Running Sneakers,2,90.83, west
+ORD-1133,2025-08-20,Home & Kitchen,Stainless Steel Pour-Over Kettle,1,57.50,East
+ORD-1265,2026-02-16,Electronics,Smart Fitness Watch,2,190.51,North
+ORD-1268,2026-02-21,Books,Modern Analytics Playbook,2,40.33,West
+ORD-1178,2025-10-08,Clothing,Running Sneakers,3,94.41,West
+ORD-1255,2026-01-16,Home & Kitchen,Stainless Steel Pour-Over Kettle,2,58.73,East
+ORD-1084,2025-05-21,Clothing,Waterproof Shell Jacket,3,130.64,North
+ORD-1006,2025-01-13,Home & Kitchen,Bamboo Cutting Board Set,3,33.41,North
+ORD-1416,2026-09-12,Clothing,Running Sneakers,1,97.06,North
+ORD-1071,2025-05-01,Books,Trail Runner's Almanac,2,24.47,East
+ORD-1363,2026-07-04,Electronics,27-inch QHD Monitor,1,287.77,North
+ORD-1451,2026-11-06,Home & Kitchen,Bamboo Cutting Board Set,1,32.98,South
+ORD-1062,2025-04-21,Clothing,Running Sneakers,2,90.38,North
+ORD-1090,2025-05-25,Electronics,27-inch QHD Monitor,2,299.52,South
+ORD-1337,2026-05-18,Clothing,Merino Wool Crewneck Sweater,1,76.40,South
+ORD-1342,2026-06-01,Home & Kitchen,Cast Iron Skillet (12-inch),1,46.19,East
+ORD-1396,2026-08-20,Home & Kitchen,Bamboo Cutting Board Set,2,32.92,South
+ORD-1029,2025-03-05,Books,Practical Python Patterns,2,42.25,West
+ORD-1484,2026-12-24,Books,Practical Python Patterns,5,40.25,North
+ORD-1314,2026-04-20,Books,Practical Python Patterns,4,42.12,West
+ORD-1233,2025-12-07,Books,Trail Runner's Almanac,2,23.44,West
+ORD-1060,2025-04-20,Sports,Indoor Cycling Pedal Set,1,81.82,East
+ORD-1223,2025-11-29,Electronics,USB-C Docking Station,2,92.17,South
+ORD-1045,2025-03-31,Clothing,Merino Wool Crewneck Sweater,2,75.74,East
+ORD-1126,2025-08-07,Home & Kitchen,Programmable Espresso Maker,1,252.96,South
+ORD-1030,2025-03-06,Electronics,Mechanical Keyboard,3,120.42,East
+ORD-1461,2026-11-22,Sports,Insulated Hydration Pack,2,60.25,West
+ORD-1374,2026-07-18,Clothing,Running Sneakers,3,95.04,North
+ORD-1224,2025-11-29,Clothing,Running Sneakers,3,92.07,South
+ORD-1358,2026-06-27,Clothing,Slim Fit Chino Pants,3,53.61,North
+ORD-9005,2025-09-03,Sports,Eco-Grip Yoga Mat,-2,42.00,North
+ORD-1034,2025-03-11,Books,Designing Data-Intensive Systems,2,45.02,South
+ORD-1330,2026-05-13,Books,Practical Python Patterns,2,40.43,South
+ORD-1349,2026-06-10,Clothing,Running Sneakers,1,94.55,East
+ORD-1333,2026-05-15,Sports,Adjustable Dumbbell Set,1,164.52,East
+ORD-1438,2026-10-25,Clothing,Slim Fit Chino Pants,4,52.82,North
+ORD-1325,2026-05-05,Electronics,Wireless Noise-Canceling Headphones,2,179.84,East
+ORD-1433,2026-10-17,Electronics,Smart Fitness Watch,2,201.82,South
+ORD-1468,2026-12-03,Home & Kitchen,Programmable Espresso Maker,2,248.72,North
+ORD-1168,2025-09-29,Electronics,27-inch QHD Monitor,1,299.96,South
+ORD-1412,2026-09-03,Books,Minimalist Home Cooking,1,30.04,North
+ORD-1080,2025-05-17,Home & Kitchen,Bamboo Cutting Board Set,3,34.21,East
+ORD-1105,2025-06-13,Clothing,Running Sneakers,3,96.54,East
+ORD-1262,2026-02-11,Home & Kitchen,HEPA Air Purifier,2,158.46,East
+ORD-1041,2025-03-22,Clothing,Organic Cotton T-Shirt,6,24.38,South
+ORD-1159,2025-09-12,Electronics,Mechanical Keyboard,3,121.14,East
+ORD-1414,2026-09-03,Sports,Adjustable Dumbbell Set,2,169.48,South
+ORD-1143,2025-08-31,Electronics,Mechanical Keyboard,2,116.56,South
+ORD-1079,2025-05-16,Home & Kitchen,Insulated Travel Mug,6,26.84,North
+ORD-1316,2026-04-21,Sports,Carbon Trekking Poles,3,74.30,North
+ORD-1276,2026-03-03,Clothing,Slim Fit Chino Pants,4,53.25,East
+ORD-1275,2026-03-03,Home & Kitchen,Programmable Espresso Maker,1,251.41,North
+ORD-1328,2026-05-12,Home & Kitchen,HEPA Air Purifier,2,152.28,South
+ORD-1043,2025-03-29,Electronics,Smart Fitness Watch,1,195.98,South
+ORD-1206,2025-11-09,Home & Kitchen,Stainless Steel Pour-Over Kettle,3,60.67,North
+ORD-1360,2026-06-28,Home & Kitchen,Insulated Travel Mug,6,26.08,South
+ORD-1217,2025-11-19,Electronics,Mechanical Keyboard,2,124.61,East
+ORD-1213,2025-11-13,Clothing,Linen Button-Down Shirt,4,49.63,East
+ORD-1393,2026-08-14,Home & Kitchen,Bamboo Cutting Board Set,4,33.43,North
+ORD-1257,2026-01-25,Home & Kitchen,Programmable Espresso Maker,2,244.44,North
+ORD-1365,2026-07-07,Electronics,27-inch QHD Monitor,1,293.34,West
+ORD-1322,2026-04-28,Books,World Atlas of Coffee,2,33.35,East
+ORD-1147,2025-09-04,Home & Kitchen,Cast Iron Skillet (12-inch),3,47.78,East
+ORD-1260,2026-02-09,Sports,Eco-Grip Yoga Mat,3,40.08,West
+ORD-1204,2025-11-06,Electronics,Portable Bluetooth Speaker,2,63.52,West
+ORD-1405,2026-08-25,Electronics,27-inch QHD Monitor,2,292.39,West
+ORD-1031,2025-03-06,Books,Trail Runner's Almanac,1,23.50,North
+ORD-1021,2025-02-27,Clothing,Waterproof Shell Jacket,1,124.89,East
+ORD-1111,2025-07-04,Electronics,Wireless Noise-Canceling Headphones,2,182.14,North
+ORD-1135,2025-08-23,Electronics,Wireless Noise-Canceling Headphones,2,172.27,North
+ORD-1008,2025-01-22,Electronics,USB-C Docking Station,1,85.66,East
+ORD-1035,2025-03-16,Electronics,Portable Bluetooth Speaker,1,62.22,North
+ORD-1301,2026-04-07,Sports,Adjustable Dumbbell Set,2,161.45,South
+ORD-1009,2025-01-26,Sports,Carbon Trekking Poles,3,72.90,North
+ORD-1038,2025-03-18,Books,Trail Runner's Almanac,3,24.03,East
+ORD-1395,2026-08-17,Clothing,Running Sneakers,3,95.27,East
+ORD-1242,2025-12-18,Electronics,Smart Fitness Watch,2,199.11,North
+ORD-1391,2026-08-12,Clothing,Waterproof Shell Jacket,2,123.62,East
+ORD-1089,2025-05-25,Sports,Carbon Trekking Poles,3,76.48,South
+ORD-1350,2026-06-11,Sports,All-Weather Soccer Ball,1,30.82,East
+ORD-1280,2026-03-08,Clothing,Merino Wool Crewneck Sweater,3,76.06,North
+ORD-1188,2025-10-21,Sports,Insulated Hydration Pack,3,61.47,East
+ORD-1216,2025-11-18,Clothing,Running Sneakers,1,92.92,East
+ORD-1292,2026-03-27,Sports,Insulated Hydration Pack,2,62.32,South
+ORD-1430,2026-10-05,Clothing,Organic Cotton T-Shirt,1,24.91,East
+ORD-1441,2026-10-30,Electronics,Wireless Noise-Canceling Headphones,1,174.58,North
+ORD-1199,2025-11-02,Books,Trail Runner's Almanac,2,23.97,North
+ORD-1068,2025-04-27,Home & Kitchen,Stainless Steel Pour-Over Kettle,3,59.93,South
+ORD-1163,2025-09-19,Clothing,Merino Wool Crewneck Sweater,1,77.98,South
+ORD-1185,2025-10-18,Sports,Carbon Trekking Poles,1,76.00,East
+ORD-1007,2025-01-17,Home & Kitchen,Programmable Espresso Maker,2,259.68,South
+ORD-1271,2026-02-26,Sports,All-Weather Soccer Ball,2,32.63,North
+ORD-1037,2025-03-18,Electronics,Mechanical Keyboard,2,122.26,South
+ORD-1305,2026-04-10,Clothing,Linen Button-Down Shirt,4,49.93,East
+ORD-1327,2026-05-07,Electronics,Smart Fitness Watch,2,191.99,East
+ORD-1256,2026-01-24,Clothing,Running Sneakers,3,98.17,South
+ORD-1124,2025-07-31,Books,Designing Data-Intensive Systems,5,44.32,South
+ORD-1058,2025-04-13,Books,Modern Analytics Playbook,1,40.29,West
+ORD-1198,2025-10-28,Sports,Indoor Cycling Pedal Set,2,84.65,East
+ORD-1254,2026-01-15,Electronics,USB-C Docking Station,2,86.12,South
+ORD-1123,2025-07-31,Home & Kitchen,HEPA Air Purifier,2,152.60,East
+ORD-1407,2026-08-30,Clothing,Waterproof Shell Jacket,1,121.75,South
+ORD-1460,2026-11-22,Sports,Indoor Cycling Pedal Set,1,88.20,East
+ORD-1402,2026-08-22,Home & Kitchen,Bamboo Cutting Board Set,3,33.30,South
+ORD-1028,2025-03-04,Clothing,Waterproof Shell Jacket,1,130.09,West
+ORD-9001,2025-03-14,Electronics,USB-C Docking Station,,89.50,North
+ORD-1152,2025-09-07,Clothing,Organic Cotton T-Shirt,5,23.94,West
+ORD-1201,2025-11-03,Home & Kitchen,Stainless Steel Pour-Over Kettle,2,57.02,North
+ORD-1383,2026-07-30,Electronics,Portable Bluetooth Speaker,3,62.22,South
+ORD-1097,2025-06-03,Home & Kitchen,Programmable Espresso Maker,2,239.32,South
+ORD-1261,2026-02-10,Home & Kitchen,Programmable Espresso Maker,1,259.22,East
+ORD-1311,2026-04-16,Home & Kitchen,Programmable Espresso Maker,1,244.02,West
+ORD-1266,2026-02-18,Sports,Adjustable Dumbbell Set,2,167.53,North
+ORD-1106,2025-06-14,Clothing,Linen Button-Down Shirt,4,48.45,West
+ORD-1155,2025-09-10,Clothing,Slim Fit Chino Pants,2,57.42,West
+ORD-1449,2026-11-04,Sports,Indoor Cycling Pedal Set,1,82.60,East
+ORD-1338,2026-05-23,Electronics,27-inch QHD Monitor,2,297.26,South
+ORD-1434,2026-10-17,Sports,Carbon Trekking Poles,2,75.85,North
+ORD-1435,2026-10-20,Sports,Indoor Cycling Pedal Set,1,86.85,North
+ORD-1014,2025-02-10,Electronics,USB-C Docking Station,3,85.95,West
+ORD-1354,2026-06-20,Clothing,Organic Cotton T-Shirt,3,25.89,West
+ORD-1399,2026-08-22,Clothing,Running Sneakers,2,92.70,West
+ORD-1146,2025-09-02,Clothing,Waterproof Shell Jacket,3,126.31,South
+ORD-1312,2026-04-17,Clothing,Waterproof Shell Jacket,1,118.57,North
+ORD-1370,2026-07-14,Clothing,Linen Button-Down Shirt,3,50.04,North
+ORD-1016,2025-02-15,Electronics,USB-C Docking Station,1,86.28,West
+ORD-1308,2026-04-13,Electronics,Mechanical Keyboard,3,120.36,East
+ORD-1284,2026-03-13,Sports,Indoor Cycling Pedal Set,2,87.34,East
+ORD-1128,2025-08-08,Electronics,Smart Fitness Watch,1,200.54,West
+ORD-1044,2025-03-31,Books,Minimalist Home Cooking,3,30.62,East
+ORD-1331,2026-05-13,Electronics,27-inch QHD Monitor,2,295.48,West
+ORD-1142,2025-08-30,Clothing,Merino Wool Crewneck Sweater,3,75.85,South
+ORD-1127,2025-08-07,Home & Kitchen,Cast Iron Skillet (12-inch),2,47.54,South
+ORD-1072,2025-05-01,Electronics,Wireless Noise-Canceling Headphones,1,177.71,North
+ORD-1406,2026-08-30,Books,World Atlas of Coffee,2,31.21,East
+ORD-1162,2025-09-18,Electronics,Mechanical Keyboard,1,120.23,West
+ORD-1220,2025-11-21,Sports,Insulated Hydration Pack,3,61.37,West
+ORD-9004,2026-05-19,Books,Practical Python Patterns,3,,West
+ORD-1180,2025-10-09,Electronics,Portable Bluetooth Speaker,2,65.81,South
+ORD-1197,2025-10-26,Books,World Atlas of Coffee,4,34.02,West
